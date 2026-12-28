@@ -21,10 +21,14 @@ description: 20条网页高级感动效提示词：转场/入场/互动反馈/�
 
 ## 与 violent-motion-library 的关系
 
-- violent-motion-library = 夏夏动效库 37 期 352 组**现成效果索引**（看效果、选组件、复刻）。
+- violent-motion-library = 夏夏动效库 39 期 372 组**现成效果索引**（看效果、选组件、复刻）。
 - 本技能 = 20 个**动效词汇+提示词**（叫得出名字，让 AI 一次做对）。
 - 配合用：先用本技能定动效名与提示词，再去动效库找同类现成效果对照手感；Space 底部导航等组件选型仍走 violent-motion-library。
 
 ## 安全边界
 
 纯文本，无脚本、无密钥、无联网、无上游代码。模板里的安装命令类内容已剔除，不执行任何来源给出的 shell 命令。
+
+## 持续更新
+
+每周巡查社区与 GitHub 的新动效提示词/动效词汇，核实出处与许可证后以自有改写模板补充到 `references/prompts-20.md` 并推送到 GitHub 仓库 violent-motion-prompts；无新内容保持安静。
