@@ -1,0 +1,4 @@
+interface:
+  display_name: "动效提示词20条"
+  short_description: "高级感动效名与提示词模板"
+  default_prompt: "Use $violent-motion-prompts to name the motion effect and write the prompt."

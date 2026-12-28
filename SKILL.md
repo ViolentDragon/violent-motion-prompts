@@ -32,3 +32,7 @@ description: 20条网页高级感动效提示词：转场/入场/互动反馈/�
 ## 持续更新
 
 每周巡查社区与 GitHub 的新动效提示词/动效词汇，核实出处与许可证后以自有改写模板补充到 `references/prompts-20.md` 并推送到 GitHub 仓库 violent-motion-prompts；无新内容保持安静。
+
+## 更新本技能
+
+用户说「更新技能/定期更新」时：在本技能目录执行 `scripts/update.ps1`（Windows）或 `scripts/update.sh`（macOS/Linux），即 `git pull --ff-only` 拉取 GitHub 最新版，然后重新读取 `references/` 下的清单再回答；提醒用户重启 Codex 后新版完全生效。不要改动本地文件，不要强推。
