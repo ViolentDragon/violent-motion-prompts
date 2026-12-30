@@ -33,5 +33,17 @@
 19. **线条描绘 Line draw**（图表/路线）：用 line draw：【路线/曲线】像现场画一样长出来，旁边数字跟随出现。【线色】
 20. **冲击震动 Impact shake**（促销加重）：用 impact shake：「【限时文案】」大字砸下来，整个画面震一下。⚠️加 reduced-motion 降级。
 
+
+## 六、补充词汇（2026-12-30 巡查增补）
+> 动效术语参考 animations.dev/vocabulary https://animations.dev/vocabulary ，以下为自有改写模板，不复制原文。
+21. **依次入场 Stagger**（列表/卡片墙）：用 stagger 让【N】张卡片依次入场，每张比上一张晚 40–60ms，单张 fade-up 16px、500ms ease-out，只播一次。【底色/卡片内容】
+22. **共享元素转场 Shared element transition**（列表进详情）：用 shared element transition：点【缩略图】后它不消失，而是放大移动成详情页的【头图】，其余内容随后淡入，返回时原路缩回。【列表/详情文案】
+23. **源头感知弹出 Origin-aware**（菜单/气泡）：用 origin-aware 做【菜单】弹出：从触发按钮的位置长出来（transform-origin 对准按钮），scale 0.95→1 + fade，200ms ease-out，关闭 150ms。【按钮文案/菜单项】
+24. **橡皮筋回弹 Rubber-banding**（拖拽边界）：用 rubber-banding 做【抽屉/列表】拖拽：拖过边界后阻力越来越大、跟手距离打折，松手弹簧回弹到位。【内容】
+25. **方向感知转场 Direction-aware transition**（多步流程）：用 direction-aware transition 做【向导】切步：下一步内容从右进、左出，返回时方向反过来，让人知道自己在往哪走。【步骤文案】
+26. **骨架屏微光 Skeleton shimmer**（加载占位）：用 skeleton shimmer 做加载占位：灰块形状与最终【卡片】布局一致，一道微光缓慢扫过，数据到了整块淡入替换，不跳版。【布局】
+27. **无缝跑马灯 Marquee**（Logo/标签墙）：用 marquee 做【Logo 墙】：双份内容无缝横滚，左右边缘渐隐，悬停暂停方便点击。【素材】
+28. **文字逐字变形 Text morph**（数值/状态变化）：用 text morph 做【状态文案】切换：旧字逐字翻走、新字逐字翻入，数字用等宽字体防抖动。【旧文案】→【新文案】
+
 ## 通用技术要求（接在每句后）
 独立 HTML 文件，CSS/JS 内嵌，填满视窗不滚动；requestAnimationFrame 驱动；只用本地字体/图片，不连外部网址；做完自检几个时间点画面再交付。真实产品 UI 时改为：微交互 150–240ms、入场 450–700ms、cubic-bezier(0.16,1,0.3,1)、同屏一个主角。

@@ -1,6 +1,6 @@
 ---
 name: violent-motion-prompts
-description: 20条网页高级感动效提示词：转场/入场/互动反馈/氛围/速度重量五类，中英文动效名+可直接套用的提示词模板。触发词：动效提示词、高级感动效、20条提示词、网页动效叫法、zoom through、overshoot。本地文本版：只做提示词清单与选型，不装不跑任何上游脚本。
+description: 20条网页高级感动效提示词+8条补充动效词汇：转场/入场/互动反馈/氛围/速度重量五类，中英文动效名+可直接套用的提示词模板。触发词：动效提示词、高级感动效、20条提示词、网页动效叫法、zoom through、overshoot。本地文本版：只做提示词清单与选型，不装不跑任何上游脚本。
 ---
 
 # 动效提示词 20 条（violent-motion-prompts）
@@ -10,7 +10,7 @@ description: 20条网页高级感动效提示词：转场/入场/互动反馈/�
 - 公开检索到高度对应的出处：Chloe Makes Design《20 個動態效果的名字》（2026-12-11 发布，12-17 更新）https://chloe.hobbyland-group.com/article/20-motion-design-effects —— 同样 20 个效果、中英文名+一句提示词。抖音视频很可能是同类清单的搬运/再创作，未证实。
 - 本技能为**自有改写的通用模板**（换掉虚构品牌与具体文案，保留动效术语这一事实性词汇），不复制原文整句。引用时署名上述来源。
 
-完整清单见 `references/prompts-20.md`。
+完整清单见 `references/prompts-20.md`（含 2026-12-30 巡查补充的 21–28 条，动效术语参考 animations.dev/vocabulary，自有改写模板）。
 
 ## 用法
 
@@ -21,7 +21,7 @@ description: 20条网页高级感动效提示词：转场/入场/互动反馈/�
 
 ## 与 violent-motion-library 的关系
 
-- violent-motion-library = 夏夏动效库 39 期 372 组**现成效果索引**（看效果、选组件、复刻）。
+- violent-motion-library = 夏夏动效库 40 期 444 组**现成效果索引**（看效果、选组件、复刻）。
 - 本技能 = 20 个**动效词汇+提示词**（叫得出名字，让 AI 一次做对）。
 - 配合用：先用本技能定动效名与提示词，再去动效库找同类现成效果对照手感；Space 底部导航等组件选型仍走 violent-motion-library。
 
